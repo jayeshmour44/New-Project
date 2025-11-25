@@ -1,0 +1,350 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Poppins, Arial, sans-serif;
+}
+
+.app-container.light {
+  background: #f3f3f3;
+  color: #000;
+}
+
+.app-container.dark {
+  background: #111;
+  color: #fff;
+}
+
+/* Layout */
+.main-layout {
+  display: flex;
+  height: 100vh;
+  padding: 20px;
+}
+
+.left-panel {
+  width: 30%;
+  padding-right: 20px;
+}
+
+.right-panel {
+  width: 70%;
+}
+
+/* Left Card */
+.left-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 6px #0002;
+}
+
+.dark .left-card {
+  background: #222;
+}
+
+/* Form */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.small {
+  padding: 4px 10px;
+}
+
+.red-btn {
+  background: red;
+}
+
+/* Theme Button */
+.theme-btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* Filters */
+.filter-buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  cursor: pointer;
+  background: #ddd;
+}
+
+.filter-buttons .active {
+  background: #333;
+  color: white;
+}
+
+/* Table */
+.right-table {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px #0002;
+}
+
+.dark .right-table {
+  background: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #0006;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  animation: popup 0.3s ease;
+}
+
+.dark .modal-box {
+  background: #222;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+@keyframes popup {
+  from { transform: scale(0.8); opacity: 0 }
+  to { transform: scale(1); opacity: 1 }
+}
+
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.no-data {
+  text-align: center;
+  color: gray;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.green {
+  background: #28a745;
+  color: white;
+}
+
+.red {
+  background: #dc3545;
+  color: white;
+}
+
+/* -------------------------------------------------- */
+/* POSTS PAGE STYLING */
+/* -------------------------------------------------- */
+
+.posts-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.posts-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Grid for cards */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 20px;
+  width: 100%;
+}
+
+
+/* Card */
+.post-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 6px #0002;
+  transition: 0.3s;
+}
+
+.dark .post-card {
+  background: #222;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 10px #0003;
+}
+
+/* Card image */
+.post-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* Makes perfect square */
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+/* Card title */
+.post-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Details Button */
+.post-card .btn {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 8px 12px;
+  background: #007bff;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.post-card .btn:hover {
+  background: #0056b3;
+}
+
+
+/* -------------------------------------------------- */
+/* PAGINATION */
+/* -------------------------------------------------- */
+
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 10px 15px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.pagination span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+/* -------------------------------------------------- */
+/* POST DETAILS PAGE */
+/* -------------------------------------------------- */
+
+.post-details {
+  max-width: 700px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px #0002;
+}
+
+.dark .post-details {
+  background: #222;
+}
+
+.post-details h1 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.post-details p {
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Big image in details */
+.post-details img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* -------------------------------------------------- */
+/* NAVBAR */
+/* -------------------------------------------------- */
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px 20px;
+  background: #007bff;
+  box-shadow: 0 2px 4px #0002;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background: #0056b3;
+}
+
+
